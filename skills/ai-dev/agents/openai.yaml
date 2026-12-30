@@ -1,0 +1,3 @@
+interface:
+  display_name: "功能开发"
+  short_description: "从真实用户入口实现功能，核对兼容路径并按项目约定验证和交付"

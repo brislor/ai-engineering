@@ -1,0 +1,3 @@
+interface:
+  display_name: "发布前核验"
+  short_description: "核对发布候选版本、回归结果和回退条件，列出阻塞项及核验依据"

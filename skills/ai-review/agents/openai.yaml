@@ -1,0 +1,3 @@
+interface:
+  display_name: "独立代码审查"
+  short_description: "以只读方式核对最终差异，给出可复现的缺陷、影响和漏测场景"

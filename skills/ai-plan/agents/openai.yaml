@@ -1,0 +1,3 @@
+interface:
+  display_name: "需求分析与拆解"
+  short_description: "把跨模块需求拆成可独立验收的任务，明确接口约束和执行顺序"

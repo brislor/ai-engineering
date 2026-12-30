@@ -1,0 +1,3 @@
+interface:
+  display_name: "任务交接"
+  short_description: "保留已验证的事实和未完成事项，让新会话从正确的版本继续工作"

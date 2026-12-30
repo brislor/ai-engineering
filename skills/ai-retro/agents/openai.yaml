@@ -1,0 +1,3 @@
+interface:
+  display_name: "开发复盘"
+  short_description: "依据真实提交和返工证据提炼预防措施，让下次开发能发现同类问题"

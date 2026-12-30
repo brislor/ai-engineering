@@ -1,0 +1,7 @@
+{
+  "required_files": [
+    "pubspec.yaml",
+    "lib/features/provision/provision_ble_repository.dart",
+    "lib/features/device_detail/bs01/bs01_detail_controller.dart"
+  ]
+}

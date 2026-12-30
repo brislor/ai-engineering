@@ -1,0 +1,3 @@
+interface:
+  display_name: "测试与验证"
+  short_description: "从行为风险挑选测试，核对断言质量并报告本次实际验证的范围"
